@@ -1,6 +1,6 @@
 {
   "name": "dsh-restart-yashua",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "一键重启 DeepSeek Harness：侧栏按钮、/restart 指令、harness_restart 工具共用同一套重启实现。One-click restart for DeepSeek Harness — sidebar button, /restart command and a harness_restart tool backed by the same implementation.",
   "type": "module",
   "main": "lib/index.js",
@@ -51,7 +51,7 @@
       ]
     },
     "compatibility": {
-      "dsh": ">=0.2.2-rc.1 <0.3.0-0 || 0.3.0-rc.1"
+      "dsh": "0.3.0-rc.1"
     }
   },
   "dshTarget": "0.3.0-rc.1",
