@@ -91,7 +91,7 @@ Set it in the profile's `cordis.patch.yml`:
 
 ## Compatibility
 
-- Target host: DeepSeek Harness `>=0.2.0-rc.1 <0.3.0-0` (declared in `dshTarget` / `dsh.compatibility`).
+- Target host: DeepSeek Harness `0.4.0-alpha.1` (tested on this exact version; declared in `dshTarget` / `dsh.compatibility`).
 - The desktop path relies on `wscript.exe` (bundled with Windows). On the web build, if the host provides a `desktopRuntime` service it takes layer 1 and `wscript` is never needed.
 - Only desktop processes on the **same path** are restarted. Layer 2 does not apply on Linux / macOS; those fall through to layer 3 and report "restart manually".
 
